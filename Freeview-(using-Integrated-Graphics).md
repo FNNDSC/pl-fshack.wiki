@@ -19,6 +19,8 @@ docker run --rm
   -v $HOME/.Xauthority:$HOME/.Xauthority -v /tmp/.X11-unix:/tmp/.X11-unix -e DISPLAY
   # run as normal user
   --env HOME --user $(id -u)
+  # not strictly necessary but it'll save you from warnings
+  --device /dev/dri
   # load your volume data
   -v $PWD/data.nii.gz:/data.nii.gz
   # docker image name and volume filename
