@@ -21,8 +21,8 @@ docker run --rm
   --env HOME --user $(id -u)
   # not strictly necessary but it'll save you from warnings
   --device /dev/dri
-  # load your volume data
+  # load your brain data
   -v $PWD/data.nii.gz:/data.nii.gz
-  # docker image name and volume filename
+  # docker image name and data filename
   fnndsc/pl-fshack:freeview /data.nii.gz
 ```
